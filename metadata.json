@@ -1,0 +1,6 @@
+{
+  "name": "Web Scraping and Dataset Builder",
+  "description": "An interactive playground to learn website data extraction, test CSS selectors, generate python BeautifulSoup & Scrapy code, and construct custom analysis datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
